@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart span {
+  background: red;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 50%;
+}
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs button {
+  padding: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.tabs .active {
+  color: red;
+  border-bottom: 2px solid red;
+}
+
+.menu {
+  padding: 10px;
+}
+
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.dish-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.counter button {
+  padding: 5px 10px;
+}
+
+.custom {
+  color: blue;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dish-card {
+    flex-direction: column;
+  }
+
+  .dish-card img {
+    width: 100%;
+  }
+}
